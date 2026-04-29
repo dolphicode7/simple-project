@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DevPortfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary-fixed-variant": "#574425",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-surface-variant": "#45464d",
+                        "surface-container": "#e5eeff",
+                        "on-secondary-fixed-variant": "#004395",
+                        "tertiary-container": "#271901",
+                        "tertiary-fixed-dim": "#dec29a",
+                        "tertiary": "#000000",
+                        "on-secondary-fixed": "#001a42",
+                        "outline": "#76777d",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f8f9ff",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-low": "#eff4ff",
+                        "primary-container": "#131b2e",
+                        "background": "#f8f9ff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "primary": "#000000",
+                        "secondary": "#0058be",
+                        "on-background": "#0b1c30",
+                        "on-primary-fixed": "#131b2e",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "tertiary-fixed": "#fcdeb5",
+                        "on-primary-container": "#7c839b",
+                        "surface-container-high": "#dce9ff",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#d3e4fe",
+                        "inverse-primary": "#bec6e0",
+                        "outline-variant": "#c6c6cd",
+                        "on-surface": "#0b1c30",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#213145",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary-container": "#2170e4",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary-container": "#98805d",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#565e74",
+                        "on-tertiary-fixed": "#271901",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-secondary-container": "#fefcff",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xs": "8px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "base": "4px",
+                        "sm": "16px",
+                        "gutter": "24px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Inter"],
+                        "h3": ["Inter"],
+                        "h1": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .hover-lift {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .hover-lift:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pt-16">
+<!-- TopNavBar -->
+<nav class="bg-white/80 dark:bg-slate-950/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-16 px-6 md:px-12 max-w-[1200px] mx-auto">
+<a class="text-xl font-bold text-slate-900 dark:text-white tracking-tighter" href="#">DevPortfolio</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 pb-1" href="#home">Home</a>
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors" href="#about">About</a>
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors" href="#projects">Projects</a>
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors" href="#contact">Contact</a>
+</div>
+<button class="font-['Inter'] text-sm font-medium tracking-tight text-blue-600 dark:text-blue-400 hover:opacity-80 transition-all duration-200 active:scale-95 transition-transform bg-transparent border border-[#CBD5E1] hover:border-blue-600 hover:bg-blue-50 px-4 py-2 rounded">
+                Resume
+            </button>
+</div>
+</nav>
+<main class="max-w-[1200px] mx-auto px-6 md:px-12 w-full">
+<!-- Hero Section -->
+<section class="py-xl flex flex-col items-center justify-center text-center min-h-[716px]" id="home">
+<h1 class="font-h1 text-h1 text-primary mb-md max-w-3xl">Hi, I'm a Web Developer</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-lg">
+                I build modern, performant, and scalable web experiences. Passionate about clean code, robust architecture, and pixel-perfect design implementation.
+            </p>
+<div class="flex gap-sm">
+<a class="inline-flex items-center justify-center px-6 py-3 bg-[#3B82F6] text-white font-label-sm text-label-sm rounded hover:bg-blue-700 hover-lift" href="#projects">
+                    View My Work
+                </a>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-xl border-t border-slate-200" id="about">
+<div class="grid md:grid-cols-2 gap-lg items-center">
+<div class="rounded-xl overflow-hidden border border-slate-200 bg-surface-variant aspect-square relative">
+<img alt="Developer at work" class="object-cover w-full h-full absolute inset-0" data-alt="professional web developer working on a laptop in a modern brightly lit office with minimalist decor" src="https://lh3.googleusercontent.com/ai      da-public/AB6AXuDEQcyrl7gRakPD22xO3OdrevRlcg57n-qJc2aV_r6rAT0VkLaAsA7QdmHc3QFv_GXoK55iFpy33XRnKoQB4TzRxLjdjiuvPxla-UP-CGh904hhhtdmIPIL38gYqlL95ire3tAPOe0H8t--s7RGhYe5EDND_xbd6oEgD_4fqfKL36C2_jaPa3kTVtCcsJNHOBdjJ96P-gghW6-A6tf9GcHkUPsQFMhcOPI27227tV6U3nCTc2RTGaFZgpuchWtkYrfGkODbCCYC254"/>
+</div>
+<div>
+<h2 class="font-h2 text-h2 text-primary mb-md">About Me</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">
+                        With over 5 years of experience in front-end and back-end development, I specialize in creating seamless user interfaces and robust APIs. My approach is methodical, focusing on scalable architecture and maintainable codebases.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">
+                        I thrive in collaborative environments and am always eager to tackle complex technical challenges that require innovative solutions.
+                    </p>
+<div class="flex flex-wrap gap-xs mt-sm">
+<span class="px-3 py-1 bg-surface-dim text-on-surface font-label-sm text-label-sm rounded-full border border-slate-200">React</span>
+<span class="px-3 py-1 bg-surface-dim text-on-surface font-label-sm text-label-sm rounded-full border border-slate-200">Node.js</span>
+<span class="px-3 py-1 bg-surface-dim text-on-surface font-label-sm text-label-sm rounded-full border border-slate-200">TypeScript</span>
+<span class="px-3 py-1 bg-surface-dim text-on-surface font-label-sm text-label-sm rounded-full border border-slate-200">Tailwind CSS</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-xl border-t border-slate-200" id="projects">
+<h2 class="font-h2 text-h2 text-primary mb-lg text-center">Selected Projects</h2>
+<div class="grid md:grid-cols-3 gap-md">
+<!-- Project 1 -->
+<div class="border border-slate-200 rounded-lg overflow-hidden bg-surface flex flex-col hover-lift">
+<div class="h-48 bg-surface-variant relative">
+<img alt="E-commerce Platform" class="object-cover w-full h-full" data-alt="clean modern dashboard interface showing analytics and sales data on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIKjIZR9gn8_bFW025I44dWIubiSHjj2Q8T4P2g_oQAq6DcbpsCg3ZnfoRMSIPnHUtlPKeZ-opiXIDvHxp3F7Nh0eGJf4cr7mqs_HnEpEkR8-PRKGzo-z88UnXyADM8k9rSGT1T3vDgfvpBMaprY0CpGE5cS-YO3C-_-0hoABGNSFHTiSIS7Nf03RFbvGOE613RVleiBOGHh5kuLJ5fU4FnAFl3wQW8KqbVw-HILKA9qLDvDQcwWr2--1kPOR2KHr2pfQng3gH-OI"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<h3 class="font-h3 text-h3 text-primary mb-xs">E-commerce Platform</h3>
+<div class="flex flex-wrap gap-xs mb-sm">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">Next.js</span>
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">Stripe</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow line-clamp-3">
+                            A high-performance e-commerce solution featuring server-side rendering, seamless checkout integration, and a comprehensive admin dashboard.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-sm border-t border-slate-100">
+<a class="text-secondary font-label-sm text-label-sm flex items-center gap-xs hover:opacity-80" href="#">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Live Demo
+                            </a>
+<a class="text-outline font-label-sm text-label-sm flex items-center gap-xs hover:text-secondary" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                            </a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="border border-slate-200 rounded-lg overflow-hidden bg-surface flex flex-col hover-lift">
+<div class="h-48 bg-surface-variant relative">
+<img alt="Task Manager" class="object-cover w-full h-full" data-alt="minimalist kanban board application interface with colorful task cards on a light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1djXEZy8A8lzzfpntZJhUWaQLAw8-2epOvvBf05tgysGOC_XwryQWOtbOwjWmw4z9SEhs2rTqq33_WqXFJQ7jf4g4HjZJKa6OO0ujzS7V7q9AO6x6-ASCxjo_GF7mE1kj45T1GMj48ZRT4hCYeacj0BPziC_NQX5Wspuy54P0clCU2MQUgFaSgFgoHyDrZ4LI_kSiLQX1C5QLl0hb9JhgxA3-Rhz3nvnpJjobAL89_nX3TQ4oKk9ND58HsshAcUNlKIDYURy7YS8"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<h3 class="font-h3 text-h3 text-primary mb-xs">Task Manager</h3>
+<div class="flex flex-wrap gap-xs mb-sm">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">React</span>
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">Firebase</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow line-clamp-3">
+                            A real-time collaborative task management tool with drag-and-drop functionality, customizable workflows, and team analytics.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-sm border-t border-slate-100">
+<a class="text-secondary font-label-sm text-label-sm flex items-center gap-xs hover:opacity-80" href="#">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Live Demo
+                            </a>
+<a class="text-outline font-label-sm text-label-sm flex items-center gap-xs hover:text-secondary" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                            </a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="border border-slate-200 rounded-lg overflow-hidden bg-surface flex flex-col hover-lift">
+<div class="h-48 bg-surface-variant relative">
+<img alt="Data Analytics Dashboard" class="object-cover w-full h-full" data-alt="abstract representation of data visualization with clean lines and subtle gradients" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2q9Of7IyYPbNX-xbtzjhS_zumRj9l8R8C7OEPF4qNgrYd82YBNyTRfzdjw_wLlKuT0whSUGcy5nBdUfsnjZoVKs57bMlnw-zju06bP9CLqI2HftBLy4v1Fj1CJfhZ10M_rSQILw3vjPZKxACGYL8_MYDxcnYgR8VaDAQWm1XcCnGB2GPjzqWHINFzJbp-QsHM0lylzZ4-Pk5DHer2l_FTL7EvaZ-UjaESDGB9TKuuk1sAxDqmtgos1OcqVAP_CjRRAEhkD3ecND8"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<h3 class="font-h3 text-h3 text-primary mb-xs">Analytics Dash</h3>
+<div class="flex flex-wrap gap-xs mb-sm">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">Vue.js</span>
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded border border-slate-200">D3.js</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow line-clamp-3">
+                            Interactive data visualization dashboard processing large datasets to provide actionable insights through customizable charting components.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-sm border-t border-slate-100">
+<a class="text-secondary font-label-sm text-label-sm flex items-center gap-xs hover:opacity-80" href="#">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Live Demo
+                            </a>
+<a class="text-outline font-label-sm text-label-sm flex items-center gap-xs hover:text-secondary" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-xl border-t border-slate-200" id="contact">
+<div class="max-w-2xl mx-auto">
+<h2 class="font-h2 text-h2 text-primary mb-sm text-center">Get In Touch</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg text-center">
+                    Have a project in mind or want to discuss potential opportunities? I'd love to hear from you.
+                </p>
+<form class="space-y-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="name">Name</label>
+<input class="w-full bg-[#F1F5F9] border border-slate-300 rounded px-4 py-3 font-body-md focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 transition-colors" id="name" name="name" placeholder="Jane Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="email">Email</label>
+<input class="w-full bg-[#F1F5F9] border border-slate-300 rounded px-4 py-3 font-body-md focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 transition-colors" id="email" name="email" placeholder="jane@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="message">Message</label>
+<textarea class="w-full bg-[#F1F5F9] border border-slate-300 rounded px-4 py-3 font-body-md focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 transition-colors resize-y" id="message" name="message" placeholder="How can I help you?" rows="4"></textarea>
+</div>
+<button class="w-full bg-[#3B82F6] text-white font-label-sm text-label-sm rounded px-6 py-3 hover:bg-blue-700 hover-lift mt-sm" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 w-full py-12 mt-20 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-semibold text-slate-800 dark:text-slate-200">
+                DevPortfolio
+            </div>
+<div class="font-['Inter'] text-sm text-slate-500 dark:text-slate-400">
+                © 2024 DevPortfolio. Built with precision and care.
+            </div>
+<div class="flex gap-4">
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:text-blue-500 transition-colors duration-200 opacity-100 hover:opacity-70" href="#">GitHub</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:text-blue-500 transition-colors duration-200 opacity-100 hover:opacity-70" href="#">LinkedIn</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:text-blue-500 transition-colors duration-200 opacity-100 hover:opacity-70" href="#">Code</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:text-blue-500 transition-colors duration-200 opacity-100 hover:opacity-70" href="#">Mail</a>
+</div>
+</div>
+</footer>
+</body></html>
